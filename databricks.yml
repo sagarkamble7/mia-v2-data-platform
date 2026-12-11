@@ -14,14 +14,14 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://adb-7405604679687888.8.azuredatabricks.net
+      host: https://dbc-112b92a0-a483.cloud.databricks.com
     variables:
       catalog: miav2databricks
 
   prod:
     mode: production
     workspace:
-      host: https://adb-7405604679687888.8.azuredatabricks.net
+      host: https://dbc-112b92a0-a483.cloud.databricks.com
     variables:
       catalog: target_dev
 
