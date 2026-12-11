@@ -23,7 +23,7 @@ targets:
     workspace:
       host: https://adb-7405604679687888.8.azuredatabricks.net
     variables:
-      catalog: miav2databricks
+      catalog: target_dev
 
 include:
   - resources/*.yml
